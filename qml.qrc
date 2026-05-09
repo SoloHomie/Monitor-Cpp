@@ -1,0 +1,44 @@
+<RCC>
+    <qresource prefix="/">
+        <file>common/AutoPage.qml</file>
+        <file>common/CustomSwitch.qml</file>
+        <file>common/DesignSystem.qml</file>
+        <file>common/HomePage.qml</file>
+        <file>common/Mainwindow.qml</file>
+        <file>common/NoticesPage.qml</file>
+        <file>common/Profile.qml</file>
+        <file>common/SettingsPage.qml</file>
+        <file>common/SolidHumidityBack.qml</file>
+        <file>common/SolidHumidityCard.qml</file>
+        <file>common/SolidHumidityFront.qml</file>
+        <file>common/SolidLightBack.qml</file>
+        <file>common/SolidLightCard.qml</file>
+        <file>common/SolidLightFront.qml</file>
+        <file>common/TemperatureBack.qml</file>
+        <file>common/TemperatureCard.qml</file>
+        <file>common/TemperatureFront.qml</file>
+        <file>common/LeftRect.qml</file>
+        <file>common/MenuRect.qml</file>
+        <file>common/ProfilePop.qml</file>
+        <file>common/StackRect.qml</file>
+        <file>common/StateManager.qml</file>
+        <file>common/Toast.qml</file>
+        <file>common/qmldir</file>
+    </qresource>
+    <qresource prefix="/svg">
+        <file>common/窗体-关闭.svg</file>
+        <file>common/窗体-向下还原.svg</file>
+        <file>common/窗体-最大化.svg</file>
+        <file>common/窗体-最小化.svg</file>
+        <file>common/发送.svg</file>
+        <file>common/光照.svg</file>
+        <file>common/人工智能.svg</file>
+        <file>common/设置.svg</file>
+        <file>common/土壤湿度.svg</file>
+        <file>common/温度.svg</file>
+        <file>common/主页.svg</file>
+        <file>common/notices.svg</file>
+        <file>common/主页 (1).svg</file>
+        <file>common/monitor_ico_96x96.ico</file>
+    </qresource>
+</RCC>
